@@ -41,9 +41,15 @@ public class HibernateAdvancedApplication {
 //			findCourseAndStudents(app, 30);
 //			findStudentAndCourses(app, 24);
 //			addMoreCoursesForStudent(app, 20);
-			
 //			deleteCoursebyId(app, 28);
+			deleteStudent(app, 26);
 		};
+	}
+
+	private void deleteStudent(AppDao app, int i) {
+		System.out.println("deleting student: "+i);
+		app.deleteStudentById(i);
+		System.out.println("deleted");
 	}
 
 	private void deleteCoursebyId(AppDao app, int i) {

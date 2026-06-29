@@ -24,4 +24,5 @@ public interface AppDao {
 	Course findCourseandStudentByCourseId(int theId);
 	Student findStudentAndCourseByStudentId(int theId);
 	void update(Student student);
+	void deleteStudentById(int theId);
 }
